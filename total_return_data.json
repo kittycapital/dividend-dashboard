@@ -1,6 +1,782 @@
 {
-  "updated": "2026-12-22 03:04",
+  "updated": "2026-12-23 01:59",
   "stocks": [
+    {
+      "ticker": "GIS",
+      "name": "General Mills, Inc.",
+      "price": 30.32,
+      "dividendYield": 8.05,
+      "dividendRate": 2.44,
+      "payoutRatio": 59.4,
+      "marketCap": 16217868288,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "consecIncreases": 7,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 5.59,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 12.96,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 21.59,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "VICI",
+      "name": "VICI Properties Inc.",
+      "price": 23.75,
+      "dividendYield": 7.75,
+      "dividendRate": 1.84,
+      "payoutRatio": 83.8,
+      "marketCap": 26150782976,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "consecIncreases": 8,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 7.04,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 20.06,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": NaN,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer, Inc.",
+      "price": 26.27,
+      "dividendYield": 6.55,
+      "dividendRate": 1.72,
+      "payoutRatio": 245.7,
+      "marketCap": 149735161856,
+      "sector": "Healthcare",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 7.38,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 21.88,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 18.66,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "MO",
+      "name": "Altria Group, Inc.",
+      "price": 76.4,
+      "dividendYield": 5.81,
+      "dividendRate": 4.44,
+      "payoutRatio": 88.4,
+      "marketCap": 127086583808,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        4,
+        6,
+        9,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 7.8,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 34.45,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": NaN,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "VZ",
+      "name": "Verizon Communications Inc.",
+      "price": 50.41,
+      "dividendYield": 5.61,
+      "dividendRate": 2.83,
+      "payoutRatio": 71.8,
+      "marketCap": 208929193984,
+      "sector": "Communication Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 22,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 7.52,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 26.64,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 35.04,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "O",
+      "name": "Realty Income Corporation",
+      "price": 58.9,
+      "dividendYield": 5.59,
+      "dividendRate": 3.29,
+      "payoutRatio": 222.3,
+      "marketCap": 56171683840,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 6.14,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 19.64,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 29.34,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "DOW",
+      "name": "Dow Inc.",
+      "price": 25.98,
+      "dividendYield": 5.39,
+      "dividendRate": 1.4,
+      "payoutRatio": 700.0,
+      "marketCap": 18806452224,
+      "sector": "Basic Materials",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 6.4,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 13.42,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 28.36,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "KMB",
+      "name": "Kimberly-Clark Corporation",
+      "price": 101.2,
+      "dividendYield": 5.06,
+      "dividendRate": 5.12,
+      "payoutRatio": 97.3,
+      "marketCap": 62103941120,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "consecIncreases": 21,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 5.37,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 14.2,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 21.43,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "RF",
+      "name": "Regions Financial Corporation",
+      "price": 24.17,
+      "dividendYield": 4.96,
+      "dividendRate": 1.2,
+      "payoutRatio": 42.9,
+      "marketCap": 20516640768,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 14,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.27,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 18.24,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 27.29,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "TFC",
+      "name": "Truist Financial Corporation",
+      "price": 42.19,
+      "dividendYield": 4.93,
+      "dividendRate": 2.08,
+      "payoutRatio": 53.6,
+      "marketCap": 50564227072,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.29,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 19.36,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 22.79,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "CCI",
+      "name": "Crown Castle Inc.",
+      "price": 90.37,
+      "dividendYield": 4.7,
+      "dividendRate": 4.25,
+      "payoutRatio": 170.7,
+      "marketCap": 38450737152,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 5.12,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 15.51,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 17.76,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "OKE",
+      "name": "ONEOK, Inc.",
+      "price": 92.38,
+      "dividendYield": 4.63,
+      "dividendRate": 4.28,
+      "payoutRatio": 65.8,
+      "marketCap": 58241007616,
+      "sector": "Energy",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "consecIncreases": 4,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 6.12,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 20.15,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 44.84,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T Inc.",
+      "price": 23.95,
+      "dividendYield": 4.63,
+      "dividendRate": 1.11,
+      "payoutRatio": 59.4,
+      "marketCap": 161338540032,
+      "sector": "Communication Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.76,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 23.4,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 41.17,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "KEY",
+      "name": "KeyCorp",
+      "price": 17.9,
+      "dividendYield": 4.58,
+      "dividendRate": 0.82,
+      "payoutRatio": 45.0,
+      "marketCap": 18902038528,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.05,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 19.55,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 22.87,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "price": 56.06,
+      "dividendYield": 4.53,
+      "dividendRate": 2.54,
+      "payoutRatio": 55.9,
+      "marketCap": 114591457280,
+      "sector": "Healthcare",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 5,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.85,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 16.57,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 23.47,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "PEP",
+      "name": "Pepsico, Inc.",
+      "price": 139.21,
+      "dividendYield": 4.25,
+      "dividendRate": 5.92,
+      "payoutRatio": 73.0,
+      "marketCap": 189707206656,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 28,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.25,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 11.13,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 18.28,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "SPG",
+      "name": "Simon Property Group, Inc.",
+      "price": 221.59,
+      "dividendYield": 4.15,
+      "dividendRate": 9.2,
+      "payoutRatio": 64.3,
+      "marketCap": 83879387136,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 5,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 5.01,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 20.59,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 33.54,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "USB",
+      "name": "U.S. Bancorp",
+      "price": 52.72,
+      "dividendYield": 4.1,
+      "dividendRate": 2.16,
+      "payoutRatio": 40.9,
+      "marketCap": 82148769792,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        6,
+        9,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.0,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 15.7,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 21.84,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "D",
+      "name": "Dominion Energy, Inc.",
+      "price": 66.18,
+      "dividendYield": 4.03,
+      "dividendRate": 2.67,
+      "payoutRatio": 88.1,
+      "marketCap": 58209681408,
+      "sector": "Utilities",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.78,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 19.53,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 21.65,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "PNC",
+      "name": "PNC Financial Services Group, I",
+      "price": 200.08,
+      "dividendYield": 4.0,
+      "dividendRate": 8.0,
+      "payoutRatio": 37.8,
+      "marketCap": 79387344896,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 16,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.61,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 14.66,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 19.57,
+          "totalReturn": NaN
+        }
+      }
+    },
     {
       "ticker": "AVB",
       "name": "AvalonBay Communities, Inc.",
@@ -34,357 +810,353 @@
       }
     },
     {
-      "ticker": "VLO",
-      "name": "Valero Energy Corporation",
-      "price": 360.98,
-      "dividendYield": 1.33,
-      "dividendRate": 4.8,
-      "payoutRatio": 10.8,
-      "marketCap": 100671700992,
-      "sector": "Energy",
-      "yearReturn": 124.8,
-      "divMonths": [
-        1,
-        2,
-        4,
-        5,
-        7,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 4,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 124.8,
-          "divReturn": 2.99,
-          "totalReturn": 127.79
-        },
-        "3y": {
-          "priceReturn": 195.21,
-          "divReturn": 11.12,
-          "totalReturn": 206.34
-        },
-        "5y": {
-          "priceReturn": 485.73,
-          "divReturn": 35.05,
-          "totalReturn": 520.78
-        }
-      }
-    },
-    {
-      "ticker": "MPC",
-      "name": "Marathon Petroleum Corporation",
-      "price": 362.5,
-      "dividendYield": 1.21,
-      "dividendRate": 4.4,
-      "payoutRatio": 7.9,
-      "marketCap": 98702319616,
-      "sector": "Energy",
-      "yearReturn": 123.18,
+      "ticker": "EXC",
+      "name": "Exelon Corporation",
+      "price": 43.62,
+      "dividendYield": 3.85,
+      "dividendRate": 1.68,
+      "payoutRatio": 64.8,
+      "marketCap": 45142192128,
+      "sector": "Utilities",
+      "yearReturn": NaN,
       "divMonths": [
         2,
-        5,
-        8,
-        11
-      ],
-      "consecIncreases": 5,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 123.18,
-          "divReturn": 2.52,
-          "totalReturn": 125.7
-        },
-        "3y": {
-          "priceReturn": 154.23,
-          "divReturn": 7.87,
-          "totalReturn": 162.09
-        },
-        "5y": {
-          "priceReturn": 538.32,
-          "divReturn": 29.55,
-          "totalReturn": 567.86
-        }
-      }
-    },
-    {
-      "ticker": "PSX",
-      "name": "Phillips 66",
-      "price": 248.6,
-      "dividendYield": 2.14,
-      "dividendRate": 5.32,
-      "payoutRatio": 16.1,
-      "marketCap": 96971988992,
-      "sector": "Energy",
-      "yearReturn": 97.77,
-      "divMonths": [
-        2,
-        5,
-        7,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 14,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 97.77,
-          "divReturn": 4.09,
-          "totalReturn": 101.86
-        },
-        "3y": {
-          "priceReturn": 103.9,
-          "divReturn": 11.8,
-          "totalReturn": 115.7
-        },
-        "5y": {
-          "priceReturn": 313.46,
-          "divReturn": 37.29,
-          "totalReturn": 350.74
-        }
-      }
-    },
-    {
-      "ticker": "TXN",
-      "name": "Texas Instruments Incorporated",
-      "price": 299.03,
-      "dividendYield": 2.03,
-      "dividendRate": 6.08,
-      "payoutRatio": 73.7,
-      "marketCap": 273244733440,
-      "sector": "Technology",
-      "yearReturn": 70.87,
-      "divMonths": [
-        1,
         3,
-        4,
         5,
         6,
-        7,
+        8,
         9,
         10,
         11,
         12
       ],
-      "consecIncreases": 23,
+      "consecIncreases": 5,
       "totalReturns": {
         "1y": {
-          "priceReturn": 70.87,
-          "divReturn": 3.3,
-          "totalReturn": 74.17
+          "priceReturn": NaN,
+          "divReturn": 4.01,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 92.85,
-          "divReturn": 10.67,
-          "totalReturn": 103.52
+          "priceReturn": NaN,
+          "divReturn": 15.13,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 84.08,
-          "divReturn": 16.16,
-          "totalReturn": 100.24
+          "priceReturn": NaN,
+          "divReturn": 23.38,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc.",
-      "price": 131.5,
-      "dividendYield": 1.28,
-      "dividendRate": 1.68,
-      "payoutRatio": 44.4,
-      "marketCap": 518431932416,
-      "sector": "Technology",
-      "yearReturn": 71.47,
+      "ticker": "CFG",
+      "name": "Citizens Financial Group, Inc.",
+      "price": 54.75,
+      "dividendYield": 3.8,
+      "dividendRate": 2.08,
+      "payoutRatio": 37.2,
+      "marketCap": 22950928384,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
       "divMonths": [
         1,
-        3,
+        2,
         4,
+        5,
         7,
-        9,
+        8,
         10,
         11
       ],
-      "consecIncreases": 15,
+      "consecIncreases": 2,
       "totalReturns": {
         "1y": {
-          "priceReturn": 71.47,
-          "divReturn": 2.18,
-          "totalReturn": 73.65
+          "priceReturn": NaN,
+          "divReturn": 3.29,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 183.21,
-          "divReturn": 10.53,
-          "totalReturn": 193.74
+          "priceReturn": NaN,
+          "divReturn": 17.65,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 145.08,
-          "divReturn": 14.82,
-          "totalReturn": 159.9
+          "priceReturn": NaN,
+          "divReturn": 22.64,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "NUE",
-      "name": "Nucor Corporation",
-      "price": 265.7,
-      "dividendYield": 0.87,
-      "dividendRate": 2.32,
-      "payoutRatio": 14.3,
-      "marketCap": 59767668736,
-      "sector": "Basic Materials",
-      "yearReturn": 63.65,
+      "ticker": "PSA",
+      "name": "Public Storage",
+      "price": 323.23,
+      "dividendYield": 3.71,
+      "dividendRate": 12.0,
+      "payoutRatio": 126.2,
+      "marketCap": 60393410560,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
       "divMonths": [
+        2,
         3,
+        5,
         6,
+        7,
+        8,
         9,
+        11,
         12
       ],
       "consecIncreases": 0,
       "totalReturns": {
         "1y": {
-          "priceReturn": 63.65,
-          "divReturn": 1.38,
-          "totalReturn": 65.03
+          "priceReturn": NaN,
+          "divReturn": 4.81,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 55.63,
-          "divReturn": 3.87,
-          "totalReturn": 59.5
+          "priceReturn": NaN,
+          "divReturn": 13.44,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 151.45,
-          "divReturn": 10.07,
-          "totalReturn": 161.52
+          "priceReturn": NaN,
+          "divReturn": 23.93,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "COP",
-      "name": "ConocoPhillips",
-      "price": 132.37,
-      "dividendYield": 2.81,
-      "dividendRate": 3.72,
-      "payoutRatio": 35.4,
-      "marketCap": 156505686016,
+      "ticker": "FITB",
+      "name": "Fifth Third Bancorp",
+      "price": 46.58,
+      "dividendYield": 3.61,
+      "dividendRate": 1.68,
+      "payoutRatio": 54.4,
+      "marketCap": 42091823104,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        6,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.48,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 14.49,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 19.96,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "KMI",
+      "name": "Kinder Morgan, Inc.",
+      "price": 33.26,
+      "dividendYield": 3.58,
+      "dividendRate": 1.19,
+      "payoutRatio": 72.8,
+      "marketCap": 74093805568,
       "sector": "Energy",
-      "yearReturn": 45.94,
+      "yearReturn": NaN,
       "divMonths": [
         1,
         2,
-        3,
         4,
         5,
-        6,
         7,
         8,
-        9,
         10,
-        11,
-        12
+        11
       ],
-      "consecIncreases": 2,
+      "consecIncreases": 9,
       "totalReturns": {
         "1y": {
-          "priceReturn": 45.94,
-          "divReturn": 3.8,
-          "totalReturn": 49.75
+          "priceReturn": NaN,
+          "divReturn": 4.52,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 23.1,
-          "divReturn": 9.07,
-          "totalReturn": 32.16
+          "priceReturn": NaN,
+          "divReturn": 22.5,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 122.49,
-          "divReturn": 31.68,
-          "totalReturn": 154.17
+          "priceReturn": NaN,
+          "divReturn": 47.7,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "AMGN",
-      "name": "Amgen Inc.",
-      "price": 470.13,
-      "dividendYield": 2.25,
-      "dividendRate": 10.56,
-      "payoutRatio": 57.6,
-      "marketCap": 254298718208,
-      "sector": "Healthcare",
-      "yearReturn": 45.61,
+      "ticker": "AMT",
+      "name": "American Tower Corporation (REI",
+      "price": 200.66,
+      "dividendYield": 3.57,
+      "dividendRate": 7.16,
+      "payoutRatio": 99.6,
+      "marketCap": 93058793472,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
+      "divMonths": [
+        4,
+        6,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.22,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.46,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 13.58,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "SJM",
+      "name": "The J.M. Smucker Company",
+      "price": 125.92,
+      "dividendYield": 3.56,
+      "dividendRate": 4.48,
+      "payoutRatio": 200.9,
+      "marketCap": 13467314176,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
       "divMonths": [
         2,
         5,
+        8,
+        9,
+        11
+      ],
+      "consecIncreases": 17,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.71,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 11.72,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 19.03,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "WEC",
+      "name": "WEC Energy Group, Inc.",
+      "price": 115.85,
+      "dividendYield": 3.52,
+      "dividendRate": 4.08,
+      "payoutRatio": 68.2,
+      "marketCap": 38113759232,
+      "sector": "Utilities",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        6,
         8,
         11
       ],
-      "consecIncreases": 15,
+      "consecIncreases": 23,
       "totalReturns": {
         "1y": {
-          "priceReturn": 45.61,
-          "divReturn": 3.12,
-          "totalReturn": 48.73
+          "priceReturn": NaN,
+          "divReturn": 3.75,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 80.63,
-          "divReturn": 10.99,
-          "totalReturn": 91.62
+          "priceReturn": NaN,
+          "divReturn": 14.25,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 147.3,
-          "divReturn": 23.61,
-          "totalReturn": 170.91
+          "priceReturn": NaN,
+          "divReturn": 21.01,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "EOG",
-      "name": "EOG Resources, Inc.",
-      "price": 143.57,
-      "dividendYield": 3.06,
-      "dividendRate": 4.4,
-      "payoutRatio": 26.3,
-      "marketCap": 74438787072,
-      "sector": "Energy",
-      "yearReturn": 43.24,
+      "ticker": "PM",
+      "name": "Philip Morris International Inc",
+      "price": 182.46,
+      "dividendYield": 3.51,
+      "dividendRate": 6.4,
+      "payoutRatio": 87.7,
+      "marketCap": 284392325120,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
       "divMonths": [
-        1,
         3,
-        4,
         6,
-        7,
         9,
         10,
         12
       ],
-      "consecIncreases": 2,
+      "consecIncreases": 0,
       "totalReturns": {
         "1y": {
-          "priceReturn": 43.24,
-          "divReturn": 4.07,
-          "totalReturn": 47.31
+          "priceReturn": NaN,
+          "divReturn": 3.84,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 29.0,
-          "divReturn": 10.48,
-          "totalReturn": 39.48
+          "priceReturn": NaN,
+          "divReturn": 18.52,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 104.14,
-          "divReturn": 37.35,
-          "totalReturn": 141.49
+          "priceReturn": NaN,
+          "divReturn": NaN,
+          "totalReturn": NaN
         }
       }
     },
     {
       "ticker": "CVX",
       "name": "Chevron Corporation",
-      "price": 204.29,
-      "dividendYield": 3.49,
+      "price": 208.29,
+      "dividendYield": 3.42,
       "dividendRate": 7.12,
       "payoutRatio": 51.8,
-      "marketCap": 398621605888,
+      "marketCap": 406426615808,
       "sector": "Energy",
-      "yearReturn": 41.35,
+      "yearReturn": NaN,
       "divMonths": [
         1,
         2,
@@ -398,68 +1170,67 @@
       "consecIncreases": 39,
       "totalReturns": {
         "1y": {
-          "priceReturn": 41.35,
-          "divReturn": 4.93,
-          "totalReturn": 46.27
+          "priceReturn": NaN,
+          "divReturn": 4.9,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 52.99,
-          "divReturn": 15.34,
-          "totalReturn": 68.33
+          "priceReturn": NaN,
+          "divReturn": 15.2,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 114.27,
-          "divReturn": 33.77,
-          "totalReturn": 148.04
+          "priceReturn": NaN,
+          "divReturn": 33.69,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "MO",
-      "name": "Altria Group, Inc.",
-      "price": 75.8,
-      "dividendYield": 5.86,
-      "dividendRate": 4.44,
-      "payoutRatio": 88.4,
-      "marketCap": 126088527872,
-      "sector": "Consumer Defensive",
-      "yearReturn": 38.08,
+      "ticker": "DUK",
+      "name": "Duke Energy Corporation (Holdin",
+      "price": 126.88,
+      "dividendYield": 3.42,
+      "dividendRate": 4.34,
+      "payoutRatio": 62.8,
+      "marketCap": 98929385472,
+      "sector": "Utilities",
+      "yearReturn": NaN,
       "divMonths": [
-        3,
-        4,
-        6,
-        9,
-        12
+        2,
+        5,
+        8,
+        11
       ],
-      "consecIncreases": 0,
+      "consecIncreases": 20,
       "totalReturns": {
         "1y": {
-          "priceReturn": 38.08,
-          "divReturn": 7.81,
-          "totalReturn": 45.89
+          "priceReturn": NaN,
+          "divReturn": 3.81,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 129.15,
-          "divReturn": 34.43,
-          "totalReturn": 163.58
+          "priceReturn": NaN,
+          "divReturn": 14.61,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 132.94,
-          "divReturn": 60.88,
-          "totalReturn": 193.82
+          "priceReturn": NaN,
+          "divReturn": 24.34,
+          "totalReturn": NaN
         }
       }
     },
     {
       "ticker": "SWK",
       "name": "Stanley Black & Decker, Inc.",
-      "price": 99.77,
-      "dividendYield": 3.37,
+      "price": 100.36,
+      "dividendYield": 3.35,
       "dividendRate": 3.36,
       "payoutRatio": 59.7,
-      "marketCap": 14835422208,
+      "marketCap": 14923153408,
       "sector": "Industrials",
-      "yearReturn": 37.74,
+      "yearReturn": NaN,
       "divMonths": [
         2,
         3,
@@ -474,1097 +1245,51 @@
       "consecIncreases": 29,
       "totalReturns": {
         "1y": {
-          "priceReturn": 37.74,
-          "divReturn": 4.61,
-          "totalReturn": 42.35
+          "priceReturn": NaN,
+          "divReturn": 4.65,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 14.51,
-          "divReturn": 11.36,
-          "totalReturn": 25.87
+          "priceReturn": NaN,
+          "divReturn": 11.29,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": -32.77,
-          "divReturn": 10.98,
-          "totalReturn": -21.78
+          "priceReturn": NaN,
+          "divReturn": 10.79,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "VZ",
-      "name": "Verizon Communications Inc.",
-      "price": 50.18,
-      "dividendYield": 5.64,
-      "dividendRate": 2.83,
-      "payoutRatio": 71.8,
-      "marketCap": 207975940096,
-      "sector": "Communication Services",
-      "yearReturn": 33.87,
+      "ticker": "SRE",
+      "name": "DBA Sempra",
+      "price": 78.73,
+      "dividendYield": 3.34,
+      "dividendRate": 2.63,
+      "payoutRatio": 56.0,
+      "marketCap": 51498840064,
+      "sector": "Utilities",
+      "yearReturn": NaN,
       "divMonths": [
-        1,
         3,
-        4,
         6,
         7,
         9,
         10,
-        12
-      ],
-      "consecIncreases": 22,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 33.87,
-          "divReturn": 7.51,
-          "totalReturn": 41.37
-        },
-        "3y": {
-          "priceReturn": 62.75,
-          "divReturn": 26.63,
-          "totalReturn": 89.38
-        },
-        "5y": {
-          "priceReturn": 30.91,
-          "divReturn": 34.98,
-          "totalReturn": 65.89
-        }
-      }
-    },
-    {
-      "ticker": "WELL",
-      "name": "Welltower Inc.",
-      "price": 255.56,
-      "dividendYield": 1.33,
-      "dividendRate": 3.4,
-      "payoutRatio": 130.1,
-      "marketCap": 187481325568,
-      "sector": "Real Estate",
-      "yearReturn": 39.04,
-      "divMonths": [
-        1,
-        2,
-        4,
-        5,
-        7,
-        8,
-        10,
-        11,
-        12
-      ],
-      "consecIncreases": 3,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 39.04,
-          "divReturn": 1.73,
-          "totalReturn": 40.77
-        },
-        "3y": {
-          "priceReturn": 200.11,
-          "divReturn": 10.05,
-          "totalReturn": 210.16
-        },
-        "5y": {
-          "priceReturn": 245.96,
-          "divReturn": 18.19,
-          "totalReturn": 264.15
-        }
-      }
-    },
-    {
-      "ticker": "XOM",
-      "name": "ExxonMobil Holdings Corporation",
-      "price": 155.9,
-      "dividendYield": 2.75,
-      "dividendRate": 4.28,
-      "payoutRatio": 42.4,
-      "marketCap": 635950792704,
-      "sector": "Energy",
-      "yearReturn": 35.45,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        11
-      ],
-      "consecIncreases": 43,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 35.45,
-          "divReturn": 3.61,
-          "totalReturn": 39.06
-        },
-        "3y": {
-          "priceReturn": 68.35,
-          "divReturn": 12.96,
-          "totalReturn": 81.31
-        },
-        "5y": {
-          "priceReturn": 202.44,
-          "divReturn": 37.31,
-          "totalReturn": 239.75
-        }
-      }
-    },
-    {
-      "ticker": "KO",
-      "name": "Coca-Cola Company (The)",
-      "price": 92.78,
-      "dividendYield": 2.28,
-      "dividendRate": 2.12,
-      "payoutRatio": 62.0,
-      "marketCap": 399130492928,
-      "sector": "Consumer Defensive",
-      "yearReturn": 35.46,
-      "divMonths": [
-        3,
-        5,
-        6,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 24,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 35.46,
-          "divReturn": 3.1,
-          "totalReturn": 38.56
-        },
-        "3y": {
-          "priceReturn": 73.02,
-          "divReturn": 11.38,
-          "totalReturn": 84.39
-        },
-        "5y": {
-          "priceReturn": 84.2,
-          "divReturn": 19.26,
-          "totalReturn": 103.46
-        }
-      }
-    },
-    {
-      "ticker": "OKE",
-      "name": "ONEOK, Inc.",
-      "price": 91.18,
-      "dividendYield": 4.69,
-      "dividendRate": 4.28,
-      "payoutRatio": 65.8,
-      "marketCap": 57484472320,
-      "sector": "Energy",
-      "yearReturn": 31.43,
-      "divMonths": [
-        1,
-        2,
-        4,
-        5,
-        7,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 4,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 31.43,
-          "divReturn": 6.17,
-          "totalReturn": 37.6
-        },
-        "3y": {
-          "priceReturn": 50.74,
-          "divReturn": 20.43,
-          "totalReturn": 71.18
-        },
-        "5y": {
-          "priceReturn": 106.1,
-          "divReturn": 45.03,
-          "totalReturn": 151.13
-        }
-      }
-    },
-    {
-      "ticker": "MRK",
-      "name": "Merck & Company, Inc.",
-      "price": 136.08,
-      "dividendYield": 2.59,
-      "dividendRate": 3.52,
-      "payoutRatio": 343.4,
-      "marketCap": 335470624768,
-      "sector": "Healthcare",
-      "yearReturn": 33.47,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        9,
-        11,
         12
       ],
       "consecIncreases": 16,
       "totalReturns": {
         "1y": {
-          "priceReturn": 33.47,
-          "divReturn": 3.36,
-          "totalReturn": 36.84
+          "priceReturn": NaN,
+          "divReturn": 3.06,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 38.34,
-          "divReturn": 9.99,
-          "totalReturn": 48.33
-        },
-        "5y": {
-          "priceReturn": 107.56,
-          "divReturn": 23.78,
-          "totalReturn": 131.34
-        }
-      }
-    },
-    {
-      "ticker": "SJM",
-      "name": "The J.M. Smucker Company",
-      "price": 124.48,
-      "dividendYield": 3.6,
-      "dividendRate": 4.48,
-      "payoutRatio": 200.9,
-      "marketCap": 13313304576,
-      "sector": "Consumer Defensive",
-      "yearReturn": 30.52,
-      "divMonths": [
-        2,
-        5,
-        8,
-        9,
-        11
-      ],
-      "consecIncreases": 17,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 30.52,
-          "divReturn": 4.66,
-          "totalReturn": 35.18
-        },
-        "3y": {
-          "priceReturn": 11.99,
-          "divReturn": 11.77,
-          "totalReturn": 23.75
-        },
-        "5y": {
-          "priceReturn": 11.3,
-          "divReturn": 19.01,
-          "totalReturn": 30.31
-        }
-      }
-    },
-    {
-      "ticker": "ABBV",
-      "name": "AbbVie Inc.",
-      "price": 287.33,
-      "dividendYield": 2.41,
-      "dividendRate": 6.92,
-      "payoutRatio": 117.3,
-      "marketCap": 507889156096,
-      "sector": "Healthcare",
-      "yearReturn": 29.84,
-      "divMonths": [
-        1,
-        4,
-        7,
-        10
-      ],
-      "consecIncreases": 13,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 29.84,
-          "divReturn": 3.13,
-          "totalReturn": 32.97
-        },
-        "3y": {
-          "priceReturn": 104.9,
-          "divReturn": 14.03,
-          "totalReturn": 118.93
-        },
-        "5y": {
-          "priceReturn": 159.88,
-          "divReturn": 28.26,
-          "totalReturn": 188.13
-        }
-      }
-    },
-    {
-      "ticker": "WMB",
-      "name": "Williams Companies, Inc. (The)",
-      "price": 73.68,
-      "dividendYield": 2.85,
-      "dividendRate": 2.1,
-      "payoutRatio": 81.7,
-      "marketCap": 92114919424,
-      "sector": "Energy",
-      "yearReturn": 28.75,
-      "divMonths": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        8,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 9,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 28.75,
-          "divReturn": 3.67,
-          "totalReturn": 32.42
-        },
-        "3y": {
-          "priceReturn": 133.36,
-          "divReturn": 19.0,
-          "totalReturn": 152.36
-        },
-        "5y": {
-          "priceReturn": 254.74,
-          "divReturn": 45.7,
-          "totalReturn": 300.44
-        }
-      }
-    },
-    {
-      "ticker": "KMI",
-      "name": "Kinder Morgan, Inc.",
-      "price": 33.1,
-      "dividendYield": 3.6,
-      "dividendRate": 1.19,
-      "payoutRatio": 72.8,
-      "marketCap": 73737371648,
-      "sector": "Energy",
-      "yearReturn": 27.73,
-      "divMonths": [
-        1,
-        2,
-        4,
-        5,
-        7,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 9,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 27.73,
-          "divReturn": 4.58,
-          "totalReturn": 32.31
-        },
-        "3y": {
-          "priceReturn": 114.24,
-          "divReturn": 22.66,
-          "totalReturn": 136.9
-        },
-        "5y": {
-          "priceReturn": 176.71,
-          "divReturn": 47.92,
-          "totalReturn": 224.63
-        }
-      }
-    },
-    {
-      "ticker": "PSA",
-      "name": "Public Storage",
-      "price": 320.59,
-      "dividendYield": 3.74,
-      "dividendRate": 12.0,
-      "payoutRatio": 126.2,
-      "marketCap": 59900141568,
-      "sector": "Real Estate",
-      "yearReturn": 27.5,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        7,
-        8,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 27.5,
-          "divReturn": 4.77,
-          "totalReturn": 32.27
-        },
-        "3y": {
-          "priceReturn": 21.23,
-          "divReturn": 13.61,
-          "totalReturn": 34.85
-        },
-        "5y": {
-          "priceReturn": 10.04,
-          "divReturn": 23.74,
-          "totalReturn": 33.78
-        }
-      }
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin Corporation",
-      "price": 609.81,
-      "dividendYield": 2.36,
-      "dividendRate": 14.4,
-      "payoutRatio": 49.0,
-      "marketCap": 140868943872,
-      "sector": "Industrials",
-      "yearReturn": 29.15,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 24,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 29.15,
-          "divReturn": 2.95,
-          "totalReturn": 32.11
-        },
-        "3y": {
-          "priceReturn": 47.2,
-          "divReturn": 9.67,
-          "totalReturn": 56.87
-        },
-        "5y": {
-          "priceReturn": 102.68,
-          "divReturn": 21.14,
-          "totalReturn": 123.81
-        }
-      }
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "price": 155.66,
-      "dividendYield": 2.11,
-      "dividendRate": 3.28,
-      "payoutRatio": 43.5,
-      "marketCap": 193071104000,
-      "sector": "Healthcare",
-      "yearReturn": 28.28,
-      "divMonths": [
-        3,
-        6,
-        9,
-        12
-      ],
-      "consecIncreases": 11,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 28.28,
-          "divReturn": 2.7,
-          "totalReturn": 30.99
-        },
-        "3y": {
-          "priceReturn": 113.94,
-          "divReturn": 13.08,
-          "totalReturn": 127.02
-        },
-        "5y": {
-          "priceReturn": 155.53,
-          "divReturn": 25.35,
-          "totalReturn": 180.88
-        }
-      }
-    },
-    {
-      "ticker": "JNJ",
-      "name": "Johnson & Johnson",
-      "price": 254.43,
-      "dividendYield": 2.11,
-      "dividendRate": 5.36,
-      "payoutRatio": 80.1,
-      "marketCap": 612491919360,
-      "sector": "Healthcare",
-      "yearReturn": 25.32,
-      "divMonths": [
-        2,
-        5,
-        8,
-        11
-      ],
-      "consecIncreases": 64,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 25.32,
-          "divReturn": 2.62,
-          "totalReturn": 27.94
-        },
-        "3y": {
-          "priceReturn": 77.69,
-          "divReturn": 10.73,
-          "totalReturn": 88.43
-        },
-        "5y": {
-          "priceReturn": 73.94,
-          "divReturn": 16.76,
-          "totalReturn": 90.71
-        }
-      }
-    },
-    {
-      "ticker": "PG",
-      "name": "Procter & Gamble Company (The)",
-      "price": 173.06,
-      "dividendYield": 2.51,
-      "dividendRate": 4.35,
-      "payoutRatio": 64.6,
-      "marketCap": 401115512832,
-      "sector": "Consumer Defensive",
-      "yearReturn": 24.8,
-      "divMonths": [
-        1,
-        4,
-        6,
-        7,
-        10
-      ],
-      "consecIncreases": 23,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 24.8,
-          "divReturn": 3.12,
-          "totalReturn": 27.92
-        },
-        "3y": {
-          "priceReturn": 28.95,
-          "divReturn": 9.29,
-          "totalReturn": 38.24
-        },
-        "5y": {
-          "priceReturn": 23.56,
-          "divReturn": 14.14,
-          "totalReturn": 37.71
-        }
-      }
-    },
-    {
-      "ticker": "SPG",
-      "name": "Simon Property Group, Inc.",
-      "price": 219.53,
-      "dividendYield": 4.19,
-      "dividendRate": 9.2,
-      "payoutRatio": 64.3,
-      "marketCap": 83099607040,
-      "sector": "Real Estate",
-      "yearReturn": 22.78,
-      "divMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "consecIncreases": 5,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 22.78,
-          "divReturn": 5.03,
-          "totalReturn": 27.81
-        },
-        "3y": {
-          "priceReturn": 77.9,
-          "divReturn": 20.79,
-          "totalReturn": 98.69
-        },
-        "5y": {
-          "priceReturn": 84.01,
-          "divReturn": 33.53,
-          "totalReturn": 117.54
-        }
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "price": 342.01,
-      "dividendYield": 0.32,
-      "dividendRate": 1.08,
-      "payoutRatio": 11.8,
-      "marketCap": 4970151673856,
-      "sector": "Technology",
-      "yearReturn": 26.66,
-      "divMonths": [
-        2,
-        5,
-        6,
-        8,
-        11
-      ],
-      "consecIncreases": 15,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 26.66,
-          "divReturn": 0.4,
-          "totalReturn": 27.05
-        },
-        "3y": {
-          "priceReturn": 78.95,
-          "divReturn": 1.62,
-          "totalReturn": 80.56
-        },
-        "5y": {
-          "priceReturn": 99.5,
-          "divReturn": 2.89,
-          "totalReturn": 102.39
-        }
-      }
-    },
-    {
-      "ticker": "CL",
-      "name": "Colgate-Palmolive Company",
-      "price": 94.53,
-      "dividendYield": 2.24,
-      "dividendRate": 2.12,
-      "payoutRatio": 81.7,
-      "marketCap": 75143831552,
-      "sector": "Consumer Defensive",
-      "yearReturn": 22.47,
-      "divMonths": [
-        1,
-        4,
-        7,
-        10
-      ],
-      "consecIncreases": 53,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 22.47,
-          "divReturn": 2.73,
-          "totalReturn": 25.2
-        },
-        "3y": {
-          "priceReturn": 29.08,
-          "divReturn": 8.4,
-          "totalReturn": 37.47
-        },
-        "5y": {
-          "priceReturn": 29.1,
-          "divReturn": 13.55,
-          "totalReturn": 42.65
-        }
-      }
-    },
-    {
-      "ticker": "APD",
-      "name": "Air Products and Chemicals, Inc",
-      "price": 291.09,
-      "dividendYield": 2.49,
-      "dividendRate": 7.24,
-      "payoutRatio": 302.1,
-      "marketCap": 64824049664,
-      "sector": "Basic Materials",
-      "yearReturn": 22.08,
-      "divMonths": [
-        1,
-        3,
-        4,
-        6,
-        7,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 2,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 22.08,
-          "divReturn": 3.03,
-          "totalReturn": 25.11
-        },
-        "3y": {
-          "priceReturn": 15.34,
-          "divReturn": 8.49,
-          "totalReturn": 23.83
-        },
-        "5y": {
-          "priceReturn": 11.18,
-          "divReturn": 13.23,
-          "totalReturn": 24.41
-        }
-      }
-    },
-    {
-      "ticker": "AMT",
-      "name": "American Tower Corporation (REI",
-      "price": 199.07,
-      "dividendYield": 3.6,
-      "dividendRate": 7.16,
-      "payoutRatio": 99.6,
-      "marketCap": 92321415168,
-      "sector": "Real Estate",
-      "yearReturn": 20.08,
-      "divMonths": [
-        4,
-        6,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 20.08,
-          "divReturn": 4.26,
-          "totalReturn": 24.34
-        },
-        "3y": {
-          "priceReturn": 2.84,
-          "divReturn": 10.51,
-          "totalReturn": 13.35
-        },
-        "5y": {
-          "priceReturn": -16.74,
-          "divReturn": 13.53,
-          "totalReturn": -3.21
-        }
-      }
-    },
-    {
-      "ticker": "D",
-      "name": "Dominion Energy, Inc.",
-      "price": 65.48,
-      "dividendYield": 4.08,
-      "dividendRate": 2.67,
-      "payoutRatio": 88.1,
-      "marketCap": 57593991168,
-      "sector": "Utilities",
-      "yearReturn": 19.13,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 19.13,
-          "divReturn": 4.86,
-          "totalReturn": 23.99
-        },
-        "3y": {
-          "priceReturn": 60.38,
-          "divReturn": 19.63,
-          "totalReturn": 80.01
-        },
-        "5y": {
-          "priceReturn": 6.37,
-          "divReturn": 21.7,
-          "totalReturn": 28.07
-        }
-      }
-    },
-    {
-      "ticker": "EMR",
-      "name": "Emerson Electric Company",
-      "price": 162.6,
-      "dividendYield": 1.46,
-      "dividendRate": 2.38,
-      "payoutRatio": 46.4,
-      "marketCap": 89273409536,
-      "sector": "Industrials",
-      "yearReturn": 22.25,
-      "divMonths": [
-        2,
-        5,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 35,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 22.25,
-          "divReturn": 1.7,
-          "totalReturn": 23.95
-        },
-        "3y": {
-          "priceReturn": 77.32,
-          "divReturn": 7.09,
-          "totalReturn": 84.41
-        },
-        "5y": {
-          "priceReturn": 99.4,
-          "divReturn": 13.06,
-          "totalReturn": 112.46
-        }
-      }
-    },
-    {
-      "ticker": "ED",
-      "name": "Consolidated Edison, Inc.",
-      "price": 114.75,
-      "dividendYield": 3.09,
-      "dividendRate": 3.55,
-      "payoutRatio": 56.4,
-      "marketCap": 42593366016,
-      "sector": "Utilities",
-      "yearReturn": 20.18,
-      "divMonths": [
-        1,
-        2,
-        4,
-        5,
-        7,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 38,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 20.18,
-          "divReturn": 3.72,
-          "totalReturn": 23.9
-        },
-        "3y": {
-          "priceReturn": 41.47,
-          "divReturn": 12.66,
-          "totalReturn": 54.13
-        },
-        "5y": {
-          "priceReturn": 62.28,
-          "divReturn": 23.58,
-          "totalReturn": 85.85
-        }
-      }
-    },
-    {
-      "ticker": "DOW",
-      "name": "Dow Inc.",
-      "price": 26.11,
-      "dividendYield": 5.36,
-      "dividendRate": 1.4,
-      "payoutRatio": 700.0,
-      "marketCap": 18900557824,
-      "sector": "Basic Materials",
-      "yearReturn": 16.63,
-      "divMonths": [
-        2,
-        5,
-        8,
-        11
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 16.63,
-          "divReturn": 6.25,
-          "totalReturn": 22.88
-        },
-        "3y": {
-          "priceReturn": -43.8,
-          "divReturn": 13.56,
-          "totalReturn": -30.25
-        },
-        "5y": {
-          "priceReturn": -36.74,
-          "divReturn": 28.83,
-          "totalReturn": -7.91
-        }
-      }
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc",
-      "price": 500.5,
-      "dividendYield": 1.28,
-      "dividendRate": 6.4,
-      "payoutRatio": 41.8,
-      "marketCap": 229771427840,
-      "sector": "Basic Materials",
-      "yearReturn": 19.71,
-      "divMonths": [
-        3,
-        5,
-        6,
-        8,
-        9,
-        12
-      ],
-      "consecIncreases": 34,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 19.71,
-          "divReturn": 1.53,
-          "totalReturn": 21.24
-        },
-        "3y": {
-          "priceReturn": 26.62,
-          "divReturn": 4.54,
-          "totalReturn": 31.16
-        },
-        "5y": {
-          "priceReturn": 59.65,
-          "divReturn": 8.85,
-          "totalReturn": 68.5
-        }
-      }
-    },
-    {
-      "ticker": "PM",
-      "name": "Philip Morris International Inc",
-      "price": 180.68,
-      "dividendYield": 3.54,
-      "dividendRate": 6.4,
-      "payoutRatio": 87.7,
-      "marketCap": 281617891328,
-      "sector": "Consumer Defensive",
-      "yearReturn": 17.14,
-      "divMonths": [
-        3,
-        6,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 17.14,
-          "divReturn": 3.9,
-          "totalReturn": 21.04
-        },
-        "3y": {
-          "priceReturn": 116.86,
-          "divReturn": 18.58,
-          "totalReturn": 135.44
-        },
-        "5y": {
-          "priceReturn": 141.45,
-          "divReturn": 35.96,
-          "totalReturn": 177.41
-        }
-      }
-    },
-    {
-      "ticker": "MMM",
-      "name": "3M Company",
-      "price": 185.23,
-      "dividendYield": 1.68,
-      "dividendRate": 3.12,
-      "payoutRatio": 45.8,
-      "marketCap": 95713812480,
-      "sector": "Industrials",
-      "yearReturn": 17.9,
-      "divMonths": [
-        2,
-        5,
-        7,
-        8,
-        11
-      ],
-      "consecIncreases": 1,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 17.9,
-          "divReturn": 1.99,
-          "totalReturn": 19.88
-        },
-        "3y": {
-          "priceReturn": 123.67,
+          "priceReturn": NaN,
           "divReturn": 11.35,
-          "totalReturn": 135.03
-        },
-        "5y": {
-          "priceReturn": 52.28,
-          "divReturn": 15.95,
-          "totalReturn": 68.24
-        }
-      }
-    },
-    {
-      "ticker": "DLR",
-      "name": "Digital Realty Trust, Inc.",
-      "price": 172.42,
-      "dividendYield": 2.83,
-      "dividendRate": 4.88,
-      "payoutRatio": 205.9,
-      "marketCap": 66380128256,
-      "sector": "Real Estate",
-      "yearReturn": 15.49,
-      "divMonths": [
-        3,
-        6,
-        9,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 15.49,
-          "divReturn": 3.27,
-          "totalReturn": 18.76
-        },
-        "3y": {
-          "priceReturn": 39.5,
-          "divReturn": 11.84,
-          "totalReturn": 51.34
-        },
-        "5y": {
-          "priceReturn": 19.33,
-          "divReturn": 16.89,
-          "totalReturn": 36.21
-        }
-      }
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "price": 399.79,
-      "dividendYield": 0.72,
-      "dividendRate": 2.88,
-      "payoutRatio": 27.9,
-      "marketCap": 1912585977856,
-      "sector": "Technology",
-      "yearReturn": 17.95,
-      "divMonths": [
-        3,
-        6,
-        9,
-        12
-      ],
-      "consecIncreases": 7,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 17.95,
-          "divReturn": 0.77,
-          "totalReturn": 18.72
-        },
-        "3y": {
-          "priceReturn": 267.07,
-          "divReturn": 6.0,
-          "totalReturn": 273.08
+          "totalReturn": NaN
         },
         "5y": {
           "priceReturn": NaN,
@@ -1574,199 +1299,55 @@
       }
     },
     {
-      "ticker": "PFE",
-      "name": "Pfizer, Inc.",
-      "price": 26.11,
-      "dividendYield": 6.59,
-      "dividendRate": 1.72,
-      "payoutRatio": 245.7,
-      "marketCap": 148823179264,
-      "sector": "Healthcare",
-      "yearReturn": 10.51,
+      "ticker": "PLD",
+      "name": "Prologis, Inc.",
+      "price": 129.81,
+      "dividendYield": 3.3,
+      "dividendRate": 4.28,
+      "payoutRatio": 93.0,
+      "marketCap": 126210490368,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
       "divMonths": [
-        1,
         2,
         3,
+        4,
         5,
         6,
         7,
-        8,
         9,
-        11
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 10.51,
-          "divReturn": 7.28,
-          "totalReturn": 17.79
-        },
-        "3y": {
-          "priceReturn": 11.62,
-          "divReturn": 21.89,
-          "totalReturn": 33.51
-        },
-        "5y": {
-          "priceReturn": -42.54,
-          "divReturn": 18.4,
-          "totalReturn": -24.15
-        }
-      }
-    },
-    {
-      "ticker": "WEC",
-      "name": "WEC Energy Group, Inc.",
-      "price": 114.95,
-      "dividendYield": 3.55,
-      "dividendRate": 4.08,
-      "payoutRatio": 68.2,
-      "marketCap": 37817667584,
-      "sector": "Utilities",
-      "yearReturn": 13.37,
-      "divMonths": [
-        2,
-        5,
-        6,
-        8,
-        11
-      ],
-      "consecIncreases": 23,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 13.37,
-          "divReturn": 3.76,
-          "totalReturn": 17.13
-        },
-        "3y": {
-          "priceReturn": 54.05,
-          "divReturn": 14.37,
-          "totalReturn": 68.42
-        },
-        "5y": {
-          "priceReturn": 43.95,
-          "divReturn": 20.98,
-          "totalReturn": 64.93
-        }
-      }
-    },
-    {
-      "ticker": "DUK",
-      "name": "Duke Energy Corporation (Holdin",
-      "price": 125.64,
-      "dividendYield": 3.45,
-      "dividendRate": 4.34,
-      "payoutRatio": 62.8,
-      "marketCap": 97962549248,
-      "sector": "Utilities",
-      "yearReturn": 11.8,
-      "divMonths": [
-        2,
-        5,
-        8,
-        11
-      ],
-      "consecIncreases": 20,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 11.8,
-          "divReturn": 3.83,
-          "totalReturn": 15.63
-        },
-        "3y": {
-          "priceReturn": 44.78,
-          "divReturn": 14.59,
-          "totalReturn": 59.36
-        },
-        "5y": {
-          "priceReturn": 47.48,
-          "divReturn": 24.3,
-          "totalReturn": 71.78
-        }
-      }
-    },
-    {
-      "ticker": "AEP",
-      "name": "American Electric Power Company",
-      "price": 124.05,
-      "dividendYield": 3.13,
-      "dividendRate": 3.88,
-      "payoutRatio": 62.1,
-      "marketCap": 67548491776,
-      "sector": "Utilities",
-      "yearReturn": 11.55,
-      "divMonths": [
-        2,
-        5,
-        6,
-        8,
         10,
-        11,
         12
       ],
-      "consecIncreases": 17,
+      "consecIncreases": 13,
       "totalReturns": {
         "1y": {
-          "priceReturn": 11.55,
-          "divReturn": 3.44,
-          "totalReturn": 14.99
+          "priceReturn": NaN,
+          "divReturn": 3.46,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 71.32,
-          "divReturn": 15.37,
-          "totalReturn": 86.7
+          "priceReturn": NaN,
+          "divReturn": 10.06,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 71.13,
-          "divReturn": 24.38,
-          "totalReturn": 95.51
-        }
-      }
-    },
-    {
-      "ticker": "CCI",
-      "name": "Crown Castle Inc.",
-      "price": 89.96,
-      "dividendYield": 4.72,
-      "dividendRate": 4.25,
-      "payoutRatio": 170.7,
-      "marketCap": 38276288512,
-      "sector": "Real Estate",
-      "yearReturn": 9.52,
-      "divMonths": [
-        3,
-        6,
-        9,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 9.52,
-          "divReturn": 5.18,
-          "totalReturn": 14.7
-        },
-        "3y": {
-          "priceReturn": -8.02,
-          "divReturn": 15.61,
-          "totalReturn": 7.59
-        },
-        "5y": {
-          "priceReturn": -41.96,
-          "divReturn": 17.74,
-          "totalReturn": -24.21
+          "priceReturn": NaN,
+          "divReturn": 13.53,
+          "totalReturn": NaN
         }
       }
     },
     {
       "ticker": "SO",
       "name": "Southern Company (The)",
-      "price": 92.14,
-      "dividendYield": 3.3,
+      "price": 92.81,
+      "dividendYield": 3.28,
       "dividendRate": 3.04,
       "payoutRatio": 68.5,
-      "marketCap": 107275010048,
+      "marketCap": 108055060480,
       "sector": "Utilities",
-      "yearReturn": 11.03,
+      "yearReturn": NaN,
       "divMonths": [
         1,
         2,
@@ -1780,315 +1361,187 @@
       "consecIncreases": 26,
       "totalReturns": {
         "1y": {
-          "priceReturn": 11.03,
-          "divReturn": 3.64,
-          "totalReturn": 14.67
+          "priceReturn": NaN,
+          "divReturn": 3.61,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 46.87,
+          "priceReturn": NaN,
           "divReturn": 14.06,
-          "totalReturn": 60.92
-        },
-        "5y": {
-          "priceReturn": 65.57,
-          "divReturn": 25.7,
-          "totalReturn": 91.27
-        }
-      }
-    },
-    {
-      "ticker": "ITW",
-      "name": "Illinois Tool Works Inc.",
-      "price": 274.73,
-      "dividendYield": 2.5,
-      "dividendRate": 6.88,
-      "payoutRatio": 58.4,
-      "marketCap": 78078271488,
-      "sector": "Industrials",
-      "yearReturn": 12.0,
-      "divMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 12.0,
-          "divReturn": 2.67,
-          "totalReturn": 14.67
-        },
-        "3y": {
-          "priceReturn": 12.69,
-          "divReturn": 7.53,
-          "totalReturn": 20.23
-        },
-        "5y": {
-          "priceReturn": 30.13,
-          "divReturn": 13.57,
-          "totalReturn": 43.7
-        }
-      }
-    },
-    {
-      "ticker": "O",
-      "name": "Realty Income Corporation",
-      "price": 58.23,
-      "dividendYield": 5.65,
-      "dividendRate": 3.29,
-      "payoutRatio": 222.3,
-      "marketCap": 55532720128,
-      "sector": "Real Estate",
-      "yearReturn": 8.41,
-      "divMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 8.41,
-          "divReturn": 6.06,
-          "totalReturn": 14.46
-        },
-        "3y": {
-          "priceReturn": 20.79,
-          "divReturn": 19.92,
-          "totalReturn": 40.71
-        },
-        "5y": {
-          "priceReturn": 9.46,
-          "divReturn": 29.38,
-          "totalReturn": 38.84
-        }
-      }
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX Corporation",
-      "price": 205.41,
-      "dividendYield": 1.42,
-      "dividendRate": 2.92,
-      "payoutRatio": 45.9,
-      "marketCap": 277188575232,
-      "sector": "Industrials",
-      "yearReturn": 12.25,
-      "divMonths": [
-        2,
-        5,
-        8,
-        11
-      ],
-      "consecIncreases": 34,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 12.25,
-          "divReturn": 1.57,
-          "totalReturn": 13.82
-        },
-        "3y": {
-          "priceReturn": 161.08,
-          "divReturn": 10.19,
-          "totalReturn": 171.27
-        },
-        "5y": {
-          "priceReturn": 171.47,
-          "divReturn": 16.52,
-          "totalReturn": 187.99
-        }
-      }
-    },
-    {
-      "ticker": "KMB",
-      "name": "Kimberly-Clark Corporation",
-      "price": 102.59,
-      "dividendYield": 4.99,
-      "dividendRate": 5.12,
-      "payoutRatio": 97.3,
-      "marketCap": 62956949504,
-      "sector": "Consumer Defensive",
-      "yearReturn": 8.04,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 21,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 8.04,
-          "divReturn": 5.39,
-          "totalReturn": 13.44
-        },
-        "3y": {
-          "priceReturn": -3.23,
-          "divReturn": 14.19,
-          "totalReturn": 10.95
-        },
-        "5y": {
-          "priceReturn": -10.12,
-          "divReturn": 21.38,
-          "totalReturn": 11.25
-        }
-      }
-    },
-    {
-      "ticker": "XEL",
-      "name": "Xcel Energy Inc.",
-      "price": 78.22,
-      "dividendYield": 3.03,
-      "dividendRate": 2.37,
-      "payoutRatio": 54.7,
-      "marketCap": 50207420416,
-      "sector": "Utilities",
-      "yearReturn": 9.21,
-      "divMonths": [
-        1,
-        3,
-        4,
-        6,
-        7,
-        8,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 9.21,
-          "divReturn": 3.28,
-          "totalReturn": 12.49
-        },
-        "3y": {
-          "priceReturn": 39.45,
-          "divReturn": 12.07,
-          "totalReturn": 51.52
+          "totalReturn": NaN
         },
         "5y": {
           "priceReturn": NaN,
-          "divReturn": NaN,
+          "divReturn": 25.74,
           "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "GD",
-      "name": "General Dynamics Corporation",
-      "price": 374.88,
-      "dividendYield": 1.7,
-      "dividendRate": 6.36,
-      "payoutRatio": 36.9,
-      "marketCap": 101301469184,
-      "sector": "Industrials",
-      "yearReturn": 10.57,
+      "ticker": "AEP",
+      "name": "American Electric Power Company",
+      "price": 124.81,
+      "dividendYield": 3.11,
+      "dividendRate": 3.88,
+      "payoutRatio": 62.1,
+      "marketCap": 67962331136,
+      "sector": "Utilities",
+      "yearReturn": NaN,
       "divMonths": [
-        1,
         2,
-        3,
-        4,
         5,
         6,
-        7,
         8,
-        9,
         10,
         11,
         12
       ],
-      "consecIncreases": 13,
+      "consecIncreases": 17,
       "totalReturns": {
         "1y": {
-          "priceReturn": 10.57,
-          "divReturn": 1.85,
-          "totalReturn": 12.42
+          "priceReturn": NaN,
+          "divReturn": 3.42,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 56.39,
-          "divReturn": 7.41,
-          "totalReturn": 63.8
+          "priceReturn": NaN,
+          "divReturn": 15.3,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 104.1,
-          "divReturn": 15.22,
-          "totalReturn": 119.32
+          "priceReturn": NaN,
+          "divReturn": 24.4,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "price": 55.75,
-      "dividendYield": 4.56,
-      "dividendRate": 2.54,
-      "payoutRatio": 55.9,
-      "marketCap": 113957789696,
+      "ticker": "MDT",
+      "name": "Medtronic plc.",
+      "price": 93.1,
+      "dividendYield": 3.09,
+      "dividendRate": 2.88,
+      "payoutRatio": 55.0,
+      "marketCap": 114177409024,
       "sector": "Healthcare",
-      "yearReturn": 6.53,
+      "yearReturn": NaN,
       "divMonths": [
         1,
         3,
         4,
-        5,
         6,
         7,
         9,
         10,
         12
       ],
-      "consecIncreases": 5,
+      "consecIncreases": 0,
       "totalReturns": {
         "1y": {
-          "priceReturn": 6.53,
-          "divReturn": 4.82,
-          "totalReturn": 11.35
+          "priceReturn": NaN,
+          "divReturn": 3.03,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 22.81,
-          "divReturn": 16.3,
-          "totalReturn": 39.11
+          "priceReturn": NaN,
+          "divReturn": 10.33,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 10.42,
-          "divReturn": 23.45,
-          "totalReturn": 33.87
+          "priceReturn": NaN,
+          "divReturn": 14.95,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "ED",
+      "name": "Consolidated Edison, Inc.",
+      "price": 115.81,
+      "dividendYield": 3.07,
+      "dividendRate": 3.55,
+      "payoutRatio": 56.4,
+      "marketCap": 42986819584,
+      "sector": "Utilities",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "consecIncreases": 38,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.71,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 12.58,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 23.6,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "EOG",
+      "name": "EOG Resources, Inc.",
+      "price": 146.38,
+      "dividendYield": 3.01,
+      "dividendRate": 4.4,
+      "payoutRatio": 26.3,
+      "marketCap": 75895726080,
+      "sector": "Energy",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 2,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 4.05,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.31,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 37.36,
+          "totalReturn": NaN
         }
       }
     },
     {
       "ticker": "NEE",
       "name": "NextEra Energy, Inc.",
-      "price": 82.23,
-      "dividendYield": 3.03,
+      "price": 83.04,
+      "dividendYield": 3.0,
       "dividendRate": 2.49,
       "payoutRatio": 43.9,
-      "marketCap": 172461490176,
+      "marketCap": 174160297984,
       "sector": "Utilities",
-      "yearReturn": 5.75,
+      "yearReturn": NaN,
       "divMonths": [
         2,
         3,
@@ -2101,337 +1554,182 @@
       "consecIncreases": 31,
       "totalReturns": {
         "1y": {
-          "priceReturn": 5.75,
-          "divReturn": 3.2,
-          "totalReturn": 8.95
+          "priceReturn": NaN,
+          "divReturn": 3.21,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 50.33,
-          "divReturn": 12.47,
-          "totalReturn": 62.8
-        },
-        "5y": {
-          "priceReturn": 3.89,
-          "divReturn": 13.13,
-          "totalReturn": 17.02
-        }
-      }
-    },
-    {
-      "ticker": "PLD",
-      "name": "Prologis, Inc.",
-      "price": 128.76,
-      "dividendYield": 3.32,
-      "dividendRate": 4.28,
-      "payoutRatio": 93.0,
-      "marketCap": 125189603328,
-      "sector": "Real Estate",
-      "yearReturn": 4.16,
-      "divMonths": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 13,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 4.16,
-          "divReturn": 3.46,
-          "totalReturn": 7.62
-        },
-        "3y": {
-          "priceReturn": 7.33,
-          "divReturn": 10.14,
-          "totalReturn": 17.47
-        },
-        "5y": {
-          "priceReturn": -7.64,
-          "divReturn": 13.49,
-          "totalReturn": 5.84
-        }
-      }
-    },
-    {
-      "ticker": "EXC",
-      "name": "Exelon Corporation",
-      "price": 43.38,
-      "dividendYield": 3.87,
-      "dividendRate": 1.68,
-      "payoutRatio": 64.8,
-      "marketCap": 44893818880,
-      "sector": "Utilities",
-      "yearReturn": 3.31,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "consecIncreases": 5,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 3.31,
-          "divReturn": 4.0,
-          "totalReturn": 7.31
-        },
-        "3y": {
-          "priceReturn": 37.75,
-          "divReturn": 15.24,
-          "totalReturn": 52.99
-        },
-        "5y": {
-          "priceReturn": 33.91,
-          "divReturn": 23.44,
-          "totalReturn": 57.35
-        }
-      }
-    },
-    {
-      "ticker": "T",
-      "name": "AT&T Inc.",
-      "price": 23.57,
-      "dividendYield": 4.71,
-      "dividendRate": 1.11,
-      "payoutRatio": 59.4,
-      "marketCap": 158778687488,
-      "sector": "Communication Services",
-      "yearReturn": 1.62,
-      "divMonths": [
-        1,
-        3,
-        4,
-        6,
-        7,
-        9,
-        10
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 1.62,
-          "divReturn": 4.79,
-          "totalReturn": 6.42
-        },
-        "3y": {
-          "priceReturn": 65.55,
-          "divReturn": 23.43,
-          "totalReturn": 88.98
-        },
-        "5y": {
-          "priceReturn": 67.87,
-          "divReturn": 41.32,
-          "totalReturn": 109.19
-        }
-      }
-    },
-    {
-      "ticker": "USB",
-      "name": "U.S. Bancorp",
-      "price": 52.62,
-      "dividendYield": 4.1,
-      "dividendRate": 2.16,
-      "payoutRatio": 40.9,
-      "marketCap": 81992941568,
-      "sector": "Financial Services",
-      "yearReturn": -0.41,
-      "divMonths": [
-        1,
-        3,
-        6,
-        9,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -0.41,
-          "divReturn": 3.97,
-          "totalReturn": 3.56
-        },
-        "3y": {
-          "priceReturn": 37.42,
-          "divReturn": 15.9,
-          "totalReturn": 53.32
-        },
-        "5y": {
-          "priceReturn": 16.92,
-          "divReturn": 21.93,
-          "totalReturn": 38.85
-        }
-      }
-    },
-    {
-      "ticker": "FITB",
-      "name": "Fifth Third Bancorp",
-      "price": 46.69,
-      "dividendYield": 3.6,
-      "dividendRate": 1.68,
-      "payoutRatio": 54.4,
-      "marketCap": 42191220736,
-      "sector": "Financial Services",
-      "yearReturn": 0.05,
-      "divMonths": [
-        3,
-        6,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 0.05,
-          "divReturn": 3.47,
-          "totalReturn": 3.53
-        },
-        "3y": {
-          "priceReturn": 50.77,
-          "divReturn": 14.69,
-          "totalReturn": 65.46
-        },
-        "5y": {
-          "priceReturn": 32.03,
-          "divReturn": 20.13,
-          "totalReturn": 52.17
-        }
-      }
-    },
-    {
-      "ticker": "CAT",
-      "name": "Caterpillar, Inc.",
-      "price": 581.44,
-      "dividendYield": 1.12,
-      "dividendRate": 6.52,
-      "payoutRatio": 24.2,
-      "marketCap": 266063560704,
-      "sector": "Industrials",
-      "yearReturn": 0.68,
-      "divMonths": [
-        1,
-        4,
-        7,
-        10,
-        12
-      ],
-      "consecIncreases": 13,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": 0.68,
-          "divReturn": 1.09,
-          "totalReturn": 1.77
-        },
-        "3y": {
-          "priceReturn": 108.29,
-          "divReturn": 6.28,
-          "totalReturn": 114.57
-        },
-        "5y": {
-          "priceReturn": 212.48,
-          "divReturn": 14.6,
-          "totalReturn": 227.07
-        }
-      }
-    },
-    {
-      "ticker": "PEP",
-      "name": "Pepsico, Inc.",
-      "price": 136.83,
-      "dividendYield": 4.33,
-      "dividendRate": 5.92,
-      "payoutRatio": 73.0,
-      "marketCap": 186463862784,
-      "sector": "Consumer Defensive",
-      "yearReturn": -3.09,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "consecIncreases": 28,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -3.09,
-          "divReturn": 4.15,
-          "totalReturn": 1.06
-        },
-        "3y": {
-          "priceReturn": -8.79,
-          "divReturn": 11.21,
-          "totalReturn": 2.42
-        },
-        "5y": {
-          "priceReturn": -4.96,
-          "divReturn": 18.26,
-          "totalReturn": 13.3
-        }
-      }
-    },
-    {
-      "ticker": "MDT",
-      "name": "Medtronic plc.",
-      "price": 92.7,
-      "dividendYield": 3.11,
-      "dividendRate": 2.88,
-      "payoutRatio": 55.0,
-      "marketCap": 113686847488,
-      "sector": "Healthcare",
-      "yearReturn": -1.98,
-      "divMonths": [
-        1,
-        3,
-        4,
-        6,
-        7,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -1.98,
-          "divReturn": 3.02,
-          "totalReturn": 1.04
-        },
-        "3y": {
-          "priceReturn": 23.81,
-          "divReturn": 10.38,
-          "totalReturn": 34.18
+          "priceReturn": NaN,
+          "divReturn": 12.37,
+          "totalReturn": NaN
         },
         "5y": {
           "priceReturn": NaN,
-          "divReturn": NaN,
+          "divReturn": 13.14,
           "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "PNC",
-      "name": "PNC Financial Services Group, I",
-      "price": 200.17,
-      "dividendYield": 4.0,
-      "dividendRate": 8.0,
-      "payoutRatio": 37.8,
-      "marketCap": 79423053824,
-      "sector": "Financial Services",
-      "yearReturn": -2.88,
+      "ticker": "XEL",
+      "name": "Xcel Energy Inc.",
+      "price": 78.93,
+      "dividendYield": 3.0,
+      "dividendRate": 2.37,
+      "payoutRatio": 54.7,
+      "marketCap": 50663149568,
+      "sector": "Utilities",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.27,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 12.03,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 18.0,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "WMB",
+      "name": "Williams Companies, Inc. (The)",
+      "price": 73.57,
+      "dividendYield": 2.85,
+      "dividendRate": 2.1,
+      "payoutRatio": 81.7,
+      "marketCap": 91977400320,
+      "sector": "Energy",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "consecIncreases": 9,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.62,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 19.01,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 45.4,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "DLR",
+      "name": "Digital Realty Trust, Inc.",
+      "price": 171.11,
+      "dividendYield": 2.85,
+      "dividendRate": 4.88,
+      "payoutRatio": 205.9,
+      "marketCap": 65875787776,
+      "sector": "Real Estate",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.26,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 11.8,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 17.05,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US, Inc.",
+      "price": 169.04,
+      "dividendYield": 2.77,
+      "dividendRate": 4.68,
+      "payoutRatio": 39.3,
+      "marketCap": 179064733696,
+      "sector": "Communication Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "consecIncreases": 3,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.19,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 7.21,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 10.04,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "price": 135.24,
+      "dividendYield": 2.75,
+      "dividendRate": 3.72,
+      "payoutRatio": 35.4,
+      "marketCap": 159899009024,
+      "sector": "Energy",
+      "yearReturn": NaN,
       "divMonths": [
         1,
         2,
@@ -2443,38 +1741,383 @@
         8,
         9,
         10,
+        11,
+        12
+      ],
+      "consecIncreases": 2,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.83,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 8.96,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 31.63,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America Corporation",
+      "price": 46.53,
+      "dividendYield": 2.75,
+      "dividendRate": 1.28,
+      "payoutRatio": 27.6,
+      "marketCap": 321066729472,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "consecIncreases": 13,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.19,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.4,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 12.9,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "price": 158.67,
+      "dividendYield": 2.7,
+      "dividendRate": 4.28,
+      "payoutRatio": 42.4,
+      "marketCap": 647250247680,
+      "sector": "Energy",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      "consecIncreases": 43,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.58,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 12.93,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 37.29,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "MRK",
+      "name": "Merck & Company, Inc.",
+      "price": 136.19,
+      "dividendYield": 2.58,
+      "dividendRate": 3.52,
+      "payoutRatio": 343.4,
+      "marketCap": 335741812736,
+      "sector": "Healthcare",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
         11,
         12
       ],
       "consecIncreases": 16,
       "totalReturns": {
         "1y": {
-          "priceReturn": -2.88,
-          "divReturn": 3.59,
-          "totalReturn": 0.71
+          "priceReturn": NaN,
+          "divReturn": 3.35,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 46.1,
-          "divReturn": 14.82,
-          "totalReturn": 60.92
+          "priceReturn": NaN,
+          "divReturn": 10.0,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 22.36,
-          "divReturn": 19.65,
-          "totalReturn": 42.02
+          "priceReturn": NaN,
+          "divReturn": 23.91,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "price": 165.15,
-      "dividendYield": 2.23,
-      "dividendRate": 3.68,
-      "payoutRatio": 28.5,
-      "marketCap": 176710500352,
+      "ticker": "WFC",
+      "name": "Wells Fargo & Company",
+      "price": 78.3,
+      "dividendYield": 2.55,
+      "dividendRate": 2.0,
+      "payoutRatio": 26.1,
+      "marketCap": 235044896768,
+      "sector": "Financial Services",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "consecIncreases": 5,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.06,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 11.02,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 17.55,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble Company (The)",
+      "price": 173.94,
+      "dividendYield": 2.5,
+      "dividendRate": 4.35,
+      "payoutRatio": 64.6,
+      "marketCap": 403155189760,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        4,
+        6,
+        7,
+        10
+      ],
+      "consecIncreases": 23,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.11,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 9.25,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 14.07,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "ITW",
+      "name": "Illinois Tool Works Inc.",
+      "price": 275.78,
+      "dividendYield": 2.49,
+      "dividendRate": 6.88,
+      "payoutRatio": 58.4,
+      "marketCap": 78376673280,
+      "sector": "Industrials",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 0,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.67,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 7.48,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 13.42,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "APD",
+      "name": "Air Products and Chemicals, Inc",
+      "price": 293.38,
+      "dividendYield": 2.47,
+      "dividendRate": 7.24,
+      "payoutRatio": 302.1,
+      "marketCap": 65334022144,
+      "sector": "Basic Materials",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12
+      ],
+      "consecIncreases": 2,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.03,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 8.42,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 13.13,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines",
+      "price": 280.76,
+      "dividendYield": 2.41,
+      "dividendRate": 6.76,
+      "payoutRatio": 57.5,
+      "marketCap": 265352134656,
       "sector": "Technology",
-      "yearReturn": -3.19,
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "consecIncreases": 31,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.28,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 13.47,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 30.72,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "price": 288.17,
+      "dividendYield": 2.4,
+      "dividendRate": 6.92,
+      "payoutRatio": 117.3,
+      "marketCap": 509374005248,
+      "sector": "Healthcare",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "consecIncreases": 13,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.12,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 14.06,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 28.03,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin Corporation",
+      "price": 614.74,
+      "dividendYield": 2.34,
+      "dividendRate": 14.4,
+      "payoutRatio": 49.0,
+      "marketCap": 142007795712,
+      "sector": "Industrials",
+      "yearReturn": NaN,
       "divMonths": [
         2,
         3,
@@ -2488,32 +2131,178 @@
       "consecIncreases": 24,
       "totalReturns": {
         "1y": {
-          "priceReturn": -3.19,
-          "divReturn": 2.14,
-          "totalReturn": -1.05
+          "priceReturn": NaN,
+          "divReturn": 2.96,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 22.54,
-          "divReturn": 7.81,
-          "totalReturn": 30.35
+          "priceReturn": NaN,
+          "divReturn": 9.63,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 1.69,
-          "divReturn": 10.22,
-          "totalReturn": 11.91
+          "priceReturn": NaN,
+          "divReturn": 20.9,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola Company (The)",
+      "price": 93.28,
+      "dividendYield": 2.27,
+      "dividendRate": 2.12,
+      "payoutRatio": 62.0,
+      "marketCap": 401281449984,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        5,
+        6,
+        9,
+        11,
+        12
+      ],
+      "consecIncreases": 24,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.11,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 11.33,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 19.24,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "price": 161.79,
+      "dividendYield": 2.27,
+      "dividendRate": 3.68,
+      "payoutRatio": 28.5,
+      "marketCap": 173115293696,
+      "sector": "Technology",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "consecIncreases": 24,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.13,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 7.7,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 10.15,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen Inc.",
+      "price": 466.96,
+      "dividendYield": 2.26,
+      "dividendRate": 10.56,
+      "payoutRatio": 57.6,
+      "marketCap": 252584017920,
+      "sector": "Healthcare",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "consecIncreases": 15,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.12,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 11.0,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 23.37,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "CL",
+      "name": "Colgate-Palmolive Company",
+      "price": 95.11,
+      "dividendYield": 2.23,
+      "dividendRate": 2.12,
+      "payoutRatio": 81.7,
+      "marketCap": 75604893696,
+      "sector": "Consumer Defensive",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "consecIncreases": 53,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.7,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 8.34,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 13.49,
+          "totalReturn": NaN
         }
       }
     },
     {
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
-      "price": 305.93,
-      "dividendYield": 2.16,
+      "price": 307.5,
+      "dividendYield": 2.15,
       "dividendRate": 6.6,
       "payoutRatio": 25.8,
-      "marketCap": 812430655488,
+      "marketCap": 816599924736,
       "sector": "Financial Services",
-      "yearReturn": -3.49,
+      "yearReturn": NaN,
       "divMonths": [
         1,
         3,
@@ -2527,32 +2316,32 @@
       "consecIncreases": 16,
       "totalReturns": {
         "1y": {
-          "priceReturn": -3.49,
-          "divReturn": 1.94,
-          "totalReturn": -1.55
+          "priceReturn": NaN,
+          "divReturn": 1.92,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 94.76,
-          "divReturn": 10.38,
-          "totalReturn": 105.14
+          "priceReturn": NaN,
+          "divReturn": 10.32,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 121.02,
-          "divReturn": 17.59,
-          "totalReturn": 138.61
+          "priceReturn": NaN,
+          "divReturn": 17.53,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "IBM",
-      "name": "International Business Machines",
-      "price": 281.44,
-      "dividendYield": 2.4,
-      "dividendRate": 6.76,
-      "payoutRatio": 57.5,
-      "marketCap": 265994813440,
-      "sector": "Technology",
-      "yearReturn": -4.5,
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "price": 251.31,
+      "dividendYield": 2.12,
+      "dividendRate": 5.32,
+      "payoutRatio": 16.1,
+      "marketCap": 98029084672,
+      "sector": "Energy",
+      "yearReturn": NaN,
       "divMonths": [
         2,
         5,
@@ -2561,35 +2350,296 @@
         10,
         11
       ],
-      "consecIncreases": 31,
+      "consecIncreases": 14,
       "totalReturns": {
         "1y": {
-          "priceReturn": -4.5,
-          "divReturn": 2.29,
-          "totalReturn": -2.21
+          "priceReturn": NaN,
+          "divReturn": 4.08,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 89.56,
-          "divReturn": 13.56,
-          "totalReturn": 103.12
+          "priceReturn": NaN,
+          "divReturn": 11.66,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 160.98,
-          "divReturn": 30.93,
-          "totalReturn": 191.9
+          "priceReturn": NaN,
+          "divReturn": 37.14,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "CFG",
-      "name": "Citizens Financial Group, Inc.",
-      "price": 54.95,
-      "dividendYield": 3.79,
-      "dividendRate": 2.08,
-      "payoutRatio": 37.2,
-      "marketCap": 23034767360,
-      "sector": "Financial Services",
-      "yearReturn": -5.57,
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "price": 254.42,
+      "dividendYield": 2.11,
+      "dividendRate": 5.36,
+      "payoutRatio": 80.1,
+      "marketCap": 612467867648,
+      "sector": "Healthcare",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "consecIncreases": 64,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.64,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.69,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 16.73,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "price": 291.86,
+      "dividendYield": 2.08,
+      "dividendRate": 6.08,
+      "payoutRatio": 73.7,
+      "marketCap": 266692984832,
+      "sector": "Technology",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 23,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 3.34,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.51,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 16.12,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "price": 161.51,
+      "dividendYield": 2.03,
+      "dividendRate": 3.28,
+      "payoutRatio": 43.5,
+      "marketCap": 200327069696,
+      "sector": "Healthcare",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "consecIncreases": 11,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.68,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 13.04,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 25.33,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "MMM",
+      "name": "3M Company",
+      "price": 184.85,
+      "dividendYield": 1.69,
+      "dividendRate": 3.12,
+      "payoutRatio": 45.8,
+      "marketCap": 95517466624,
+      "sector": "Industrials",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        7,
+        8,
+        11
+      ],
+      "consecIncreases": 1,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 1.98,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 11.17,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 15.74,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "GD",
+      "name": "General Dynamics Corporation",
+      "price": 378.31,
+      "dividendYield": 1.68,
+      "dividendRate": 6.36,
+      "payoutRatio": 36.9,
+      "marketCap": 102228328448,
+      "sector": "Industrials",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 13,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 1.86,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 7.35,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 15.15,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "EMR",
+      "name": "Emerson Electric Company",
+      "price": 161.89,
+      "dividendYield": 1.47,
+      "dividendRate": 2.38,
+      "payoutRatio": 46.4,
+      "marketCap": 88883585024,
+      "sector": "Industrials",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        8,
+        10,
+        11
+      ],
+      "consecIncreases": 35,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 1.69,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 7.01,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 12.86,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "price": 206.84,
+      "dividendYield": 1.41,
+      "dividendRate": 2.92,
+      "payoutRatio": 45.9,
+      "marketCap": 279118282752,
+      "sector": "Industrials",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "consecIncreases": 34,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 1.57,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.09,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 16.36,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "VLO",
+      "name": "Valero Energy Corporation",
+      "price": 365.69,
+      "dividendYield": 1.31,
+      "dividendRate": 4.8,
+      "payoutRatio": 10.8,
+      "marketCap": 101985239040,
+      "sector": "Energy",
+      "yearReturn": NaN,
       "divMonths": [
         1,
         2,
@@ -2600,70 +2650,256 @@
         10,
         11
       ],
-      "consecIncreases": 2,
+      "consecIncreases": 4,
       "totalReturns": {
         "1y": {
-          "priceReturn": -5.57,
-          "divReturn": 3.26,
-          "totalReturn": -2.31
+          "priceReturn": NaN,
+          "divReturn": 2.97,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 85.61,
-          "divReturn": 17.9,
-          "totalReturn": 103.51
+          "priceReturn": NaN,
+          "divReturn": 11.04,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 46.19,
-          "divReturn": 22.88,
-          "totalReturn": 69.07
+          "priceReturn": NaN,
+          "divReturn": 34.84,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "VICI",
-      "name": "VICI Properties Inc.",
-      "price": 23.52,
-      "dividendYield": 7.82,
-      "dividendRate": 1.84,
-      "payoutRatio": 83.8,
-      "marketCap": 25897533440,
+      "ticker": "WELL",
+      "name": "Welltower Inc.",
+      "price": 258.65,
+      "dividendYield": 1.31,
+      "dividendRate": 3.4,
+      "payoutRatio": 130.1,
+      "marketCap": 189748183040,
       "sector": "Real Estate",
-      "yearReturn": -9.35,
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "consecIncreases": 3,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 1.73,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.0,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 18.23,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "price": 130.62,
+      "dividendYield": 1.29,
+      "dividendRate": 1.68,
+      "payoutRatio": 44.4,
+      "marketCap": 514962554880,
+      "sector": "Technology",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "consecIncreases": 15,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.18,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 10.49,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 14.64,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "price": 502.56,
+      "dividendYield": 1.27,
+      "dividendRate": 6.4,
+      "payoutRatio": 41.8,
+      "marketCap": 230717145088,
+      "sector": "Basic Materials",
+      "yearReturn": NaN,
+      "divMonths": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        12
+      ],
+      "consecIncreases": 34,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 1.53,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 4.55,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 8.75,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "price": 367.24,
+      "dividendYield": 1.2,
+      "dividendRate": 4.4,
+      "payoutRatio": 7.9,
+      "marketCap": 99992936448,
+      "sector": "Energy",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "consecIncreases": 5,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 2.5,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 7.8,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 29.58,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar, Inc.",
+      "price": 574.32,
+      "dividendYield": 1.14,
+      "dividendRate": 6.52,
+      "payoutRatio": 24.2,
+      "marketCap": 262805487616,
+      "sector": "Industrials",
+      "yearReturn": NaN,
+      "divMonths": [
+        1,
+        4,
+        7,
+        10,
+        12
+      ],
+      "consecIncreases": 13,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 1.09,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 6.17,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 14.31,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "NUE",
+      "name": "Nucor Corporation",
+      "price": 269.43,
+      "dividendYield": 0.86,
+      "dividendRate": 2.32,
+      "payoutRatio": 14.3,
+      "marketCap": 60606705664,
+      "sector": "Basic Materials",
+      "yearReturn": NaN,
       "divMonths": [
         3,
         6,
         9,
         12
       ],
-      "consecIncreases": 8,
+      "consecIncreases": 0,
       "totalReturns": {
         "1y": {
-          "priceReturn": -9.35,
-          "divReturn": 7.01,
-          "totalReturn": -2.33
+          "priceReturn": NaN,
+          "divReturn": 1.38,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": -9.76,
-          "divReturn": 20.27,
-          "totalReturn": 10.5
+          "priceReturn": NaN,
+          "divReturn": 3.86,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 9.32,
-          "divReturn": 40.68,
-          "totalReturn": 50.0
+          "priceReturn": NaN,
+          "divReturn": 10.01,
+          "totalReturn": NaN
         }
       }
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 458.76,
+      "price": 458.91,
       "dividendYield": 0.85,
       "dividendRate": 3.92,
       "payoutRatio": 19.0,
-      "marketCap": 3406840987648,
+      "marketCap": 3407954837504,
       "sector": "Technology",
-      "yearReturn": -4.61,
+      "yearReturn": NaN,
       "divMonths": [
         2,
         5,
@@ -2674,326 +2910,90 @@
       "consecIncreases": 21,
       "totalReturns": {
         "1y": {
-          "priceReturn": -4.61,
+          "priceReturn": NaN,
           "divReturn": 0.77,
-          "totalReturn": -3.84
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": 25.33,
+          "priceReturn": NaN,
           "divReturn": 2.78,
-          "totalReturn": 28.11
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": 43.48,
-          "divReturn": 4.85,
-          "totalReturn": 48.33
+          "priceReturn": NaN,
+          "divReturn": 4.83,
+          "totalReturn": NaN
         }
       }
     },
     {
-      "ticker": "SRE",
-      "name": "DBA Sempra",
-      "price": 78.05,
-      "dividendYield": 3.37,
-      "dividendRate": 2.63,
-      "payoutRatio": 56.0,
-      "marketCap": 51054039040,
-      "sector": "Utilities",
-      "yearReturn": -8.66,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 388.94,
+      "dividendYield": 0.74,
+      "dividendRate": 2.88,
+      "payoutRatio": 27.9,
+      "marketCap": 1860679761920,
+      "sector": "Technology",
+      "yearReturn": NaN,
       "divMonths": [
         3,
         6,
-        7,
         9,
-        10,
         12
-      ],
-      "consecIncreases": 16,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -8.66,
-          "divReturn": 3.08,
-          "totalReturn": -5.58
-        },
-        "3y": {
-          "priceReturn": 16.33,
-          "divReturn": 11.46,
-          "totalReturn": 27.8
-        },
-        "5y": {
-          "priceReturn": 41.27,
-          "divReturn": 23.37,
-          "totalReturn": 64.64
-        }
-      }
-    },
-    {
-      "ticker": "RF",
-      "name": "Regions Financial Corporation",
-      "price": 24.09,
-      "dividendYield": 4.98,
-      "dividendRate": 1.2,
-      "payoutRatio": 42.9,
-      "marketCap": 20448733184,
-      "sector": "Financial Services",
-      "yearReturn": -9.87,
-      "divMonths": [
-        1,
-        2,
-        3,
-        4,
-        6,
-        7,
-        8,
-        9,
-        10,
-        12
-      ],
-      "consecIncreases": 14,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -9.87,
-          "divReturn": 4.23,
-          "totalReturn": -5.64
-        },
-        "3y": {
-          "priceReturn": 42.08,
-          "divReturn": 18.52,
-          "totalReturn": 60.6
-        },
-        "5y": {
-          "priceReturn": 39.28,
-          "divReturn": 27.52,
-          "totalReturn": 66.8
-        }
-      }
-    },
-    {
-      "ticker": "KEY",
-      "name": "KeyCorp",
-      "price": 17.98,
-      "dividendYield": 4.56,
-      "dividendRate": 0.82,
-      "payoutRatio": 45.0,
-      "marketCap": 18986516480,
-      "sector": "Financial Services",
-      "yearReturn": -11.82,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        7,
-        8,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -11.82,
-          "divReturn": 4.02,
-          "totalReturn": -7.8
-        },
-        "3y": {
-          "priceReturn": 44.46,
-          "divReturn": 19.76,
-          "totalReturn": 64.22
-        },
-        "5y": {
-          "priceReturn": 1.39,
-          "divReturn": 22.95,
-          "totalReturn": 24.34
-        }
-      }
-    },
-    {
-      "ticker": "TFC",
-      "name": "Truist Financial Corporation",
-      "price": 41.87,
-      "dividendYield": 4.97,
-      "dividendRate": 2.08,
-      "payoutRatio": 53.6,
-      "marketCap": 50180710400,
-      "sector": "Financial Services",
-      "yearReturn": -13.73,
-      "divMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        7,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 0,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -13.73,
-          "divReturn": 4.29,
-          "totalReturn": -9.45
-        },
-        "3y": {
-          "priceReturn": 31.11,
-          "divReturn": 19.54,
-          "totalReturn": 50.65
-        },
-        "5y": {
-          "priceReturn": -6.83,
-          "divReturn": 22.97,
-          "totalReturn": 16.14
-        }
-      }
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US, Inc.",
-      "price": 168.55,
-      "dividendYield": 2.78,
-      "dividendRate": 4.68,
-      "payoutRatio": 39.3,
-      "marketCap": 178540396544,
-      "sector": "Communication Services",
-      "yearReturn": -11.9,
-      "divMonths": [
-        2,
-        5,
-        8,
-        11
-      ],
-      "consecIncreases": 3,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -11.9,
-          "divReturn": 2.21,
-          "totalReturn": -9.69
-        },
-        "3y": {
-          "priceReturn": 14.15,
-          "divReturn": 7.26,
-          "totalReturn": 21.41
-        },
-        "5y": {
-          "priceReturn": 48.07,
-          "divReturn": 9.99,
-          "totalReturn": 58.06
-        }
-      }
-    },
-    {
-      "ticker": "BAC",
-      "name": "Bank of America Corporation",
-      "price": 46.9,
-      "dividendYield": 2.73,
-      "dividendRate": 1.28,
-      "payoutRatio": 27.6,
-      "marketCap": 323619815424,
-      "sector": "Financial Services",
-      "yearReturn": -14.15,
-      "divMonths": [
-        2,
-        3,
-        5,
-        6,
-        8,
-        9,
-        11,
-        12
-      ],
-      "consecIncreases": 13,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -14.15,
-          "divReturn": 2.2,
-          "totalReturn": -11.95
-        },
-        "3y": {
-          "priceReturn": 50.57,
-          "divReturn": 10.53,
-          "totalReturn": 61.1
-        },
-        "5y": {
-          "priceReturn": 19.94,
-          "divReturn": 12.94,
-          "totalReturn": 32.89
-        }
-      }
-    },
-    {
-      "ticker": "WFC",
-      "name": "Wells Fargo & Company",
-      "price": 78.25,
-      "dividendYield": 2.56,
-      "dividendRate": 2.0,
-      "payoutRatio": 26.1,
-      "marketCap": 234894786560,
-      "sector": "Financial Services",
-      "yearReturn": -15.14,
-      "divMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        7,
-        8,
-        10,
-        11
-      ],
-      "consecIncreases": 5,
-      "totalReturns": {
-        "1y": {
-          "priceReturn": -15.14,
-          "divReturn": 2.06,
-          "totalReturn": -13.08
-        },
-        "3y": {
-          "priceReturn": 70.62,
-          "divReturn": 11.12,
-          "totalReturn": 81.74
-        },
-        "5y": {
-          "priceReturn": 84.4,
-          "divReturn": 17.67,
-          "totalReturn": 102.07
-        }
-      }
-    },
-    {
-      "ticker": "GIS",
-      "name": "General Mills, Inc.",
-      "price": 30.07,
-      "dividendYield": 8.11,
-      "dividendRate": 2.44,
-      "payoutRatio": 59.4,
-      "marketCap": 16084145152,
-      "sector": "Consumer Defensive",
-      "yearReturn": -32.18,
-      "divMonths": [
-        1,
-        4,
-        7,
-        10
       ],
       "consecIncreases": 7,
       "totalReturns": {
         "1y": {
-          "priceReturn": -32.18,
-          "divReturn": 5.5,
-          "totalReturn": -26.68
+          "priceReturn": NaN,
+          "divReturn": NaN,
+          "totalReturn": NaN
         },
         "3y": {
-          "priceReturn": -46.0,
-          "divReturn": 13.0,
-          "totalReturn": -33.0
+          "priceReturn": NaN,
+          "divReturn": 6.61,
+          "totalReturn": NaN
         },
         "5y": {
-          "priceReturn": -43.78,
-          "divReturn": 21.69,
-          "totalReturn": -22.09
+          "priceReturn": NaN,
+          "divReturn": 17.76,
+          "totalReturn": NaN
+        }
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 341.54,
+      "dividendYield": 0.32,
+      "dividendRate": 1.08,
+      "payoutRatio": 11.8,
+      "marketCap": 4963321774080,
+      "sector": "Technology",
+      "yearReturn": NaN,
+      "divMonths": [
+        2,
+        5,
+        6,
+        8,
+        11
+      ],
+      "consecIncreases": 15,
+      "totalReturns": {
+        "1y": {
+          "priceReturn": NaN,
+          "divReturn": 0.39,
+          "totalReturn": NaN
+        },
+        "3y": {
+          "priceReturn": NaN,
+          "divReturn": 1.62,
+          "totalReturn": NaN
+        },
+        "5y": {
+          "priceReturn": NaN,
+          "divReturn": 2.88,
+          "totalReturn": NaN
         }
       }
     }
